@@ -1,0 +1,25 @@
+venv/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Other virtual environments
+.venv/
+env/
+
+# Locally stored model weights and tokenizer files
+saved_model/
+
+# Local secrets and environment settings
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
